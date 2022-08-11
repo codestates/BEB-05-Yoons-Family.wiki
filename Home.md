@@ -60,5 +60,4 @@ Parameter
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_account|문자열|해당 유저의 계정|필수|
-|user_nickname|문자열|해당 유저의 닉네임|필수 아님|
 |user_balance|문자열|해당 유저의 잔고|필수|
