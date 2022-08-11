@@ -2,9 +2,9 @@
 
 ## <API 명세서>
 
-### 1. NFT 보유 목록 조회
+### - NFT 보유 목록 조회
 
-**Request**
+#### **Request**
 
 GET /explore
 
@@ -20,7 +20,7 @@ ex)
 
 parameter가 없는 GET 요청은 서버에 등록되어 있는 모든 NFT를 조회합니다.
 
-**Response**
+#### **Response**
 
 응답은 다음과 같은 JSON 형식입니다.
 
@@ -46,9 +46,11 @@ parameter가 없는 GET 요청은 서버에 등록되어 있는 모든 NFT를 �
 |token_description|문자열|NFT에 대한 설명|
 |token_price|숫자|NFT의 가격|
 
-### 2. 지갑 연결 시 계정 정보 저장
+---
 
-**Request**
+### - 지갑 연결 시 계정 정보 저장
+
+#### **Request**
 
 POST /connect
 
