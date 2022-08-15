@@ -428,7 +428,165 @@ ex)/opensea?contractaddress=0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb&tokenId=1
     "highest_buyer_commitment": null,
     "token_id": "1"
 }
+
+### - 원하는 Collection의 NFT를 원하는 수 만큼 조회
+
+#### **Request**
+
+GET /opensea/onlycollections
+
+Parameter
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|limit|숫자|조회하고 싶은 NFT의 수|필수|
+|collection_slug|문자열|collection slug|필수|
+
+ex)/opensea/onlycollections?limit=10&collection_slug=clonex
+
+#### **Response**
+
+응답은 다음과 같은 JSON 형식입니다.
+
+```json
+[
+    {
+        "id": 580249434,
+        "num_sales": 0,
+        "background_color": null,
+        "image_url": "https://lh3.googleusercontent.com/XTyuxLaB1EC5jkzUBbFot5vH3R8tfTsk9wFAdqQqkhibBHdcelMUiIEjB2kvnfNF487meoNL9YygnR5elJDJhQyvPqVa4A9U9hRv",
+        "image_preview_url": "https://lh3.googleusercontent.com/XTyuxLaB1EC5jkzUBbFot5vH3R8tfTsk9wFAdqQqkhibBHdcelMUiIEjB2kvnfNF487meoNL9YygnR5elJDJhQyvPqVa4A9U9hRv=s250",
+        "image_thumbnail_url": "https://lh3.googleusercontent.com/XTyuxLaB1EC5jkzUBbFot5vH3R8tfTsk9wFAdqQqkhibBHdcelMUiIEjB2kvnfNF487meoNL9YygnR5elJDJhQyvPqVa4A9U9hRv=s128",
+        "image_original_url": "https://clonex-assets.rtfkt.com/images/19357.png",
+        "animation_url": null,
+        "animation_original_url": null,
+        "name": "CloneX #7889",
+        "description": "🧬 CLONE X 🧬\n\n20,000 next-gen Avatars, by RTFKT and Takashi Murakami 🌸\n\nIf you own a clone without any Murakami trait please read the terms regarding RTFKT - Owned Content here: https://rtfkt.com/legal-2A\n\nYou are also entitled to a commercial license, please read the terms to that here: https://rtfkt.com/legal-2C",
+        "external_link": null,
+        "asset_contract": {
+            "address": "0x49cf6f5d44e70224e2e23fdcdd2c053f30ada28b",
+            "asset_contract_type": "non-fungible",
+            "created_date": "2021-12-12T13:51:22.173653",
+            "name": "CloneX",
+            "nft_version": "3.0",
+            "opensea_version": null,
+            "owner": 141800495,
+            "schema_name": "ERC721",
+            "symbol": "CloneX",
+            "total_supply": "0",
+            "description": "🧬 CLONE X 🧬\r\n\r\n20,000 next-gen Avatars, by RTFKT and Takashi Murakami 🌸",
+            "external_link": "http://www.rtfkt.com",
+            "image_url": "https://lh3.googleusercontent.com/XN0XuD8Uh3jyRWNtPTFeXJg_ht8m5ofDx6aHklOiy4amhFuWUa0JaR6It49AH8tlnYS386Q0TW_-Lmedn0UET_ko1a3CbJGeu5iHMg=s120",
+            "default_to_fiat": false,
+            "dev_buyer_fee_basis_points": 0,
+            "dev_seller_fee_basis_points": 500,
+            "only_proxied_transfers": false,
+            "opensea_buyer_fee_basis_points": 0,
+            "opensea_seller_fee_basis_points": 250,
+            "buyer_fee_basis_points": 0,
+            "seller_fee_basis_points": 750,
+            "payout_address": "0xe65b6865dbce299ae6a20efcc7543362540741d8"
+        },
+        "permalink": "https://opensea.io/assets/ethereum/0x49cf6f5d44e70224e2e23fdcdd2c053f30ada28b/19357",
+        "collection": {
+            "banner_image_url": "https://lh3.googleusercontent.com/4elUtz8UyFYDH34vDxd4hpQX8S-EdkFq8s9ombkuQTDBWLwHvsjRM_RXWT2zX8Vt2bAiO2BHslwN57FyTW1JIn_FyFI0BsZfmvmeJQ=s2500",
+            "chat_url": null,
+            "created_date": "2021-12-12T18:32:58.410707",
+            "default_to_fiat": false,
+            "description": "🧬 CLONE X 🧬\r\n\r\n20,000 next-gen Avatars, by RTFKT and Takashi Murakami 🌸",
+            "dev_buyer_fee_basis_points": "0",
+            "dev_seller_fee_basis_points": "500",
+            "discord_url": "https://discord.gg/RTFKT",
+            "display_data": {
+                "card_display_style": "contain"
+            },
+            "external_url": "http://www.rtfkt.com",
+            "featured": false,
+            "featured_image_url": "https://lh3.googleusercontent.com/IUO8EeKXUXiy0lAtp5qnNJa4KoUu-Nu_kYqcl5JUxw29YKPABYAuhQi-ihQR3j6IFrEJHAhKQ_e9s940frbA5jb1l0SHih3nP2UV5jw=s300",
+            "hidden": false,
+            "safelist_request_status": "verified",
+            "image_url": "https://lh3.googleusercontent.com/XN0XuD8Uh3jyRWNtPTFeXJg_ht8m5ofDx6aHklOiy4amhFuWUa0JaR6It49AH8tlnYS386Q0TW_-Lmedn0UET_ko1a3CbJGeu5iHMg=s120",
+            "is_subject_to_whitelist": false,
+            "large_image_url": "https://lh3.googleusercontent.com/IUO8EeKXUXiy0lAtp5qnNJa4KoUu-Nu_kYqcl5JUxw29YKPABYAuhQi-ihQR3j6IFrEJHAhKQ_e9s940frbA5jb1l0SHih3nP2UV5jw=s300",
+            "medium_username": null,
+            "name": "CLONE X - X TAKASHI MURAKAMI",
+            "only_proxied_transfers": false,
+            "opensea_buyer_fee_basis_points": "0",
+            "opensea_seller_fee_basis_points": "250",
+            "payout_address": "0xe65b6865dbce299ae6a20efcc7543362540741d8",
+            "require_email": false,
+            "short_description": null,
+            "slug": "clonex",
+            "telegram_url": null,
+            "twitter_username": "RTFKTstudios",
+            "instagram_username": "RTFKTSTUDIOS",
+            "wiki_url": null,
+            "is_nsfw": false
+        },
+        "decimals": null,
+        "token_metadata": "https://clonex-assets.rtfkt.com/19357",
+        "is_nsfw": false,
+        "owner": {
+            "user": {
+                "username": "II_Cr4zZy_zZ"
+            },
+            "profile_img_url": "https://storage.googleapis.com/opensea-static/opensea-profile/6.png",
+            "address": "0xfa46ad58763732eec983a0e0e2cb11ec8267b486",
+            "config": ""
+        },
+        "seaport_sell_orders": null,
+        "creator": {
+            "user": {
+                "username": "RTFKTCLONEXTM"
+            },
+            "profile_img_url": "https://storage.googleapis.com/opensea-static/opensea-profile/18.png",
+            "address": "0x12ea19217c65f36385bb030d00525c1034e2f0af",
+            "config": "verified"
+        },
+        "traits": [
+            {
+                "trait_type": "Clothing",
+                "value": "BLCK BNDN Shirt",
+                "display_type": null,
+                "max_value": null,
+                "trait_count": 293,
+                "order": null
+            },
+            {
+                "trait_type": "DNA",
+                "value": "Robot",
+                "display_type": null,
+                "max_value": null,
+                "trait_count": 5795,
+                "order": null
+            },
+            {
+                "trait_type": "Hair",
+                "value": "BRWN Ponytail",
+                "display_type": null,
+                "max_value": null,
+                "trait_count": 114,
+                "order": null
+            },
+            {
+                "trait_type": "Type",
+                "value": "MK-BLCK",
+                "display_type": null,
+                "max_value": null,
+                "trait_count": 493,
+                "order": null
+            }
+        ],
+        "last_sale": null,
+        "top_bid": null,
+        "listing_date": null,
+        "is_presale": false,
+        "transfer_fee_payment_token": null,
+        "transfer_fee": null,
+        "token_id": "19357"
+    }
+]
 ```
+
 ### - NFT Collections 조회
 
 #### **Request**
@@ -718,4 +876,8 @@ Parameter
 |---------|----|-----------|---------|
 |user_account|문자열|해당 유저의 계정|필수|
 |user_balance|문자열|해당 유저의 잔고|필수|
-|chain|문자열|해당 유저의 네트워크체인|
+|chain|문자열|해당 유저의 네트워크 체인|
+
+1) 새로운 계정으로 지갑 연결 했을 경우 : 연결한 유저의 계정, 잔고, 네트워크 체인 정보를 데이터베이스에 추가합니다.
+2) 계정을 다른 네트워크 체인에 연결할 경우 : 연결한 유저의 계정, 잔고, 네트워크 체인 정보를 데이터베이스에 추가합니다.
+3) 현재 계정의 잔고가 변할 경우 : 새로운 잔고 정보를 기존 데이터베이스에 업데이트 합니다.
