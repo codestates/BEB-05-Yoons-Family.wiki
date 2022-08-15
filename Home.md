@@ -428,6 +428,7 @@ ex)/opensea?contractaddress=0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb&tokenId=1
     "highest_buyer_commitment": null,
     "token_id": "1"
 }
+```
 
 ### - 원하는 Collection의 NFT를 원하는 수 만큼 조회
 
@@ -876,7 +877,7 @@ Parameter
 |---------|----|-----------|---------|
 |user_account|문자열|해당 유저의 계정|필수|
 |user_balance|문자열|해당 유저의 잔고|필수|
-|chain|문자열|해당 유저의 네트워크 체인|
+|chain|문자열|해당 유저의 네트워크 체인|필수|
 
 1) 새로운 계정으로 지갑 연결 했을 경우 : 연결한 유저의 계정, 잔고, 네트워크 체인 정보를 데이터베이스에 추가합니다.
 2) 계정을 다른 네트워크 체인에 연결할 경우 : 연결한 유저의 계정, 잔고, 네트워크 체인 정보를 데이터베이스에 추가합니다.
